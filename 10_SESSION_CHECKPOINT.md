@@ -1,7 +1,7 @@
 # 10 — Session Checkpoint
 
-**Diperbarui:** 8 Desember 2026 (WIB)
-**Fungsi:** titik lanjut untuk sesi Claude berikutnya, termasuk di akun Claude yang berbeda. Perbarui file ini setiap selesai satu tahap kerja; jangan menumpuk banyak versi. Versi 24 Nov 2026 (audit TTS Pilot 02) masih ada di riwayat commit.
+**Diperbarui:** 14 Desember 2026 (WIB)
+**Fungsi:** titik lanjut untuk sesi Claude berikutnya, termasuk di akun Claude yang berbeda. Perbarui file ini setiap selesai satu tahap kerja; jangan menumpuk banyak versi. Versi 24 Nov 2026 (audit TTS Pilot 02) dan 8 Des 2026 (hanya Cinta Rasul) masih ada di riwayat commit.
 
 ## Cara melanjutkan (untuk Claude di sesi baru)
 1. Baca `README.md`, `00_MASTER_INDEX.md`, `05_AI_WORKING_RULES.md` (termasuk bagian "Alur GitHub"), `08_CLAUDE_PROJECT_SETUP.md`, lalu file ini.
@@ -19,7 +19,15 @@
 - **Pengujian:** uji otomatis Chromium (ponsel 390 px) dengan data soal asli menyelesaikan semua 6 TTS, 6 Berburu Kata, 6 Matching, 2 Misi Khusus, dan 2 Bonus (profil Adik dan Kakak): masing-masing 9 bintang, nol galat JS, nol 404. Pengguna menguji di ponsel asli dan menyatakan baik. Kenyaringan suara belum bisa dinilai Claude; iPhone belum diuji.
 - **Repo lama** `khusnajulidar/pnata-digital-projects`: PR #3 (alat dan data), #4 (game), #5 (perbaikan bank `.md`, README 9 bintang/tujuh ulama) sudah digabung ke `main`. Salinan game lama di `petualangan-cinta-rasul/game/` adalah versi sebelum suara dan keyboard (masih dengan `?buka=semua`); rujukan terbaru ada di repo `cinta-rasul-game`.
 
-## Keputusan pengguna terbaru (5–8 Des 2026)
+## Status proyek: Menara Awan (kelas 3 SD) dan Taman Ceria (TK) — diperbarui 14 Des 2026
+- **Alamat:** https://khusnajulidar.github.io/menara-awan/ dan https://khusnajulidar.github.io/taman-ceria/ (repo publik `khusnajulidar/menara-awan` dan `khusnajulidar/taman-ceria`, GitHub Pages dari `main`/root). Proses deploy keduanya berhasil dan isi repo sama persis dengan paket yang dibuat Claude (selain `.nojekyll`). Situs live belum dibuka Claude, dan pengguna belum mengonfirmasi uji di ponsel.
+- **Menara Awan:** satu berkas `index.html`; 5 permainan x 3 level (Parkour Awan, Lari Lorong, Bangun Balok, Tangkap Jawaban, Labirin Angka; labirin acak baru tiap soal). Level 1 tambah-kurang ratusan, level 2 kali 2-9, level 3 bagi. Karakter orisinal "Penjelajah Lentera" (kubus berkaki, tanpa wajah). Efek suara disintesis kode, tanpa musik, ada tombol bisu. Bintang tersimpan di localStorage.
+- **Taman Ceria:** `index.html` + `audio/` (69 mp3); 5 permainan x 3 level (Cocokkan Huruf, Tebalkan Huruf, Urutan Wudhu, Balap Perahu tanpa lawan dan tanpa waktu, Gelembung Huruf). Suara dibuat dengan Piper (model id_ID news_tts) lalu diubah menjadi suara laki-laki dengan Praat; **lisensi data latih model belum diverifikasi**. Berkas yang tidak ada akan memakai suara bawaan perangkat.
+- **Daftar rekaman untuk suara pengganti:** spreadsheet 69 baris (nama berkas, kalimat, kelompok, centang) di https://claude.ai/artifact/CpZZ5i5D7HCt3bx6uZEdd1. Berkas hasil rekaman diberi nama persis sama (mp3) dan menimpa isi `audio/` lewat Upload di GitHub web.
+- **Keputusan pengguna (14 Des 2026):** gim orisinal yang hanya mengadopsi pola permainan populer (bukan nama, karakter, atau kode gim lain); tanpa musik; suara laki-laki yang ramah; Taman Ceria tanpa makhluk bernyawa pada gambar; gambar dibuat manual di aplikasi Gemini (bukan lewat API); dua gim dipublikasikan di repo terpisah. Cabang `calon-game-edukasi` di `pnata-digital-projects` berisi versi lama dan boleh dihapus.
+- **Tertunda:** uji di ponsel (tebalkan huruf, suara, kontrol, tegak dan mendatar); materi wudhu, adab, dan ucapan di Balap Perahu ditinjau ustadz; rekam suara sendiri (terutama nama huruf dan `doa.mp3` berisi doa dari sumber shahih); emoji anggota badan di Urutan Wudhu bisa diganti benda; poles tampilan (latar buatan Gemini, animasi); pesan di atas arena sempat menutupi benda di Tangkap Jawaban dan Labirin pada 4 detik pertama.
+
+## Keputusan pengguna terbaru untuk Cinta Rasul (5–8 Des 2026)
 1. Alur GitHub: perubahan pasti dan disetujui langsung ke `main`, tanpa branch per revisi (dicatat di `05`).
 2. Bintang: 9 (satu per permainan utama). Bonus dan Misi Khusus memberi lencana, bukan bintang. Bonus Kakak 7 pasangan, Adik 5.
 3. Suara: efek dan latar langsung hidup bawaan; bisa dimatikan di Progres.
@@ -39,7 +47,8 @@
 ## Belum diverifikasi
 - Dalil, lafaz Arab, terjemahan, dan nomor hadis/ayat di semua materi.
 - Kenyaringan suara dan perilaku audio di iPhone.
+- Isi soal dan ucapan di Taman Ceria (Balap Perahu level 2 dan 3, urutan wudhu), serta perilaku tebalkan huruf dan suara di ponsel asli.
 - Total 486 commit dan isi branch non-main di repo lain (audit 24 Nov).
 
 ## Langkah berikutnya
-- Pengguna memulai pembahasan game baru di chat baru. Pola kerja yang sudah terbukti untuk Cinta Rasul: repo publik tersendiri per game, `index.html` di akar, `aset/` lokal, GitHub Pages; aset dibuat dengan Gemini lalu dikonversi (PNG/WebP) dan diperiksa Claude; uji otomatis Playwright sebelum rilis.
+- Menara Awan dan Taman Ceria sudah terbit; lanjutkan dari "Tindakan tertunda" di bagian statusnya (uji ponsel dulu, lalu poles). Cinta Rasul menunggu keputusan di bagian bawah. Pola kerja yang sudah terbukti untuk Cinta Rasul: repo publik tersendiri per game, `index.html` di akar, `aset/` lokal, GitHub Pages; aset dibuat dengan Gemini lalu dikonversi (PNG/WebP) dan diperiksa Claude; uji otomatis Playwright sebelum rilis.
