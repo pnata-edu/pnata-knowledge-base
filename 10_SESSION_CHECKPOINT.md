@@ -38,7 +38,7 @@
 7. Gaya visual: Soft 3D Playful; tanpa manusia, wajah, siluet, hewan, teks, atau kaligrafi pada aset.
 
 ## Tindakan tertunda / perlu keputusan pengguna
-- `03_DECISION_LOG.md` di `main` sudah memuat keputusan 2–3 Des dan 5–8 Des (diperiksa 19 Des 2026). Branch `catatan/keputusan-cinta-rasul-2026-12-03` belum diperiksa apakah masih ada; bila masih ada dan sudah tidak diperlukan, boleh dihapus pengguna.
+- `03_DECISION_LOG.md` di `main` sudah memuat keputusan 2–3 Des dan 5–8 Des (diperiksa 19 Des 2026). Branch `catatan/keputusan-cinta-rasul-2026-12-03` sudah seluruhnya masuk ke `main` (PR #4; commit ujung `db8fc34` ada di riwayat `main`) dan aman dihapus pengguna.
 - Materi bank soal: nomor hadis/ayat **tidak diverifikasi independen oleh Claude**; disarankan ditinjau ustadz/pakar sebelum diedarkan luas. README repo game masih menyebut bank sebagai draf.
 - File bank `.md` yang belum disamakan ejaannya (Abu Bakar, sahabat, Thalib, binti): Matching W1–3, Berburu Kata W3, Bonus, audit gabungan, master index.
 - Salinan lama di repo `pnata-digital-projects` (folder game dan Pages) bisa membingungkan; opsi: biarkan, hapus folder, atau jadikan repo private (cek dulu tautan Netlify).
