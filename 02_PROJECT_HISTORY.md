@@ -1,7 +1,7 @@
 # 02 — Project History
 
 ## 1. Yuk Belajar Adab Makan
-[Repository](https://github.com/khusnajulidar/pnata-digital-projects/tree/main/adab-makan)
+[Repository](https://github.com/pnata-edu/pnata-digital-projects/tree/main/adab-makan)
 
 - Target 3–4 tahun; web responsif; HTML/CSS/JS; LocalStorage; hosting rencana Netlify.
 - Lima misi, 25 aktivitas, maksimum 5 bintang:
@@ -16,10 +16,10 @@
 - 11 mockup visual tercatat disiapkan/disetujui; file HTML/CSS/JS dan audio narasi aktivitas 01–25 + feedback tersedia.
 - README masih menandai verifikasi agama/lafaz/audio/terjemahan, penyempurnaan mekanik dan integrasi aset, integrasi audio, QA, deployment sebagai belum selesai pada snapshot. Commit kemudian mengindikasikan integrasi sebagian mockup; belum membuktikan semua 25 aktivitas selesai.
 
-Dokumen: [GDD](https://github.com/khusnajulidar/pnata-digital-projects/blob/main/adab-makan/GDD.md), [UI spec](https://github.com/khusnajulidar/pnata-digital-projects/blob/main/adab-makan/UI-IMPLEMENTATION-SPEC.md), [Mockup map](https://github.com/khusnajulidar/pnata-digital-projects/blob/main/adab-makan/MOCKUP-ACTIVITY-MAP.md), [Islamic references](https://github.com/khusnajulidar/pnata-digital-projects/blob/main/adab-makan/REFERENSI-ISLAM.md), [Asset needs](https://github.com/khusnajulidar/pnata-digital-projects/blob/main/adab-makan/ASSET-ILLUSTRATION-NEEDS.md).
+Dokumen: [GDD](https://github.com/pnata-edu/pnata-digital-projects/blob/main/adab-makan/GDD.md), [UI spec](https://github.com/pnata-edu/pnata-digital-projects/blob/main/adab-makan/UI-IMPLEMENTATION-SPEC.md), [Mockup map](https://github.com/pnata-edu/pnata-digital-projects/blob/main/adab-makan/MOCKUP-ACTIVITY-MAP.md), [Islamic references](https://github.com/pnata-edu/pnata-digital-projects/blob/main/adab-makan/REFERENSI-ISLAM.md), [Asset needs](https://github.com/pnata-edu/pnata-digital-projects/blob/main/adab-makan/ASSET-ILLUSTRATION-NEEDS.md).
 
 ## 2. Petualangan Cinta Rasul
-[Repository](https://github.com/khusnajulidar/pnata-digital-projects/tree/main/petualangan-cinta-rasul)
+[Repository](https://github.com/pnata-edu/pnata-digital-projects/tree/main/petualangan-cinta-rasul)
 
 - Game HTML responsif untuk SD kelas 1–6; profil Adik (1–3) dan Kakak (4–6); bank soal tertanam, target offline/no external API.
 - Tiga wilayah: Jejak Rasulullah ﷺ, Keluarga Rasulullah ﷺ, Taman Para Shahabat.
@@ -31,10 +31,10 @@ Dokumen: [GDD](https://github.com/khusnajulidar/pnata-digital-projects/blob/main
 - Bonus v1.0 menunggu proofreading/uji keterbacaan. README menyebut delapan ulama, tetapi daftar yang terlihat hanya tujuh nama; perlu verifikasi.
 - TTS Pilot 02 HTML dan JSON pilot tersedia; QA browser/responsivitas harus dibuktikan.
 
-Dokumen: [README](https://github.com/khusnajulidar/pnata-digital-projects/blob/main/petualangan-cinta-rasul/README.md), [Audit 126 butir](https://github.com/khusnajulidar/pnata-digital-projects/blob/main/petualangan-cinta-rasul/materi/audit-akhir-gabungan-tts-berburu-kata-matching-v1.0.md), [Audit register](https://github.com/khusnajulidar/pnata-digital-projects/blob/main/petualangan-cinta-rasul/materi/master-index-audit-register-v0.1.md).
+Dokumen: [README](https://github.com/pnata-edu/pnata-digital-projects/blob/main/petualangan-cinta-rasul/README.md), [Audit 126 butir](https://github.com/pnata-edu/pnata-digital-projects/blob/main/petualangan-cinta-rasul/materi/audit-akhir-gabungan-tts-berburu-kata-matching-v1.0.md), [Audit register](https://github.com/pnata-edu/pnata-digital-projects/blob/main/petualangan-cinta-rasul/materi/master-index-audit-register-v0.1.md).
 
 ## 3. Petualangan Huruf Hijaiyah
-[Repository](https://github.com/khusnajulidar/pnata-digital-projects/tree/main/petualangan-huruf-hijaiyah)
+[Repository](https://github.com/pnata-edu/pnata-digital-projects/tree/main/petualangan-huruf-hijaiyah)
 
 - Game edukasi interaktif untuk anak 4–8 tahun.
 - Banyak versi HTML bertahap, terutama Misi 3; ada catatan finalisasi visual dan commit tahap Misi 4.
@@ -44,7 +44,7 @@ Dokumen: [README](https://github.com/khusnajulidar/pnata-digital-projects/blob/m
 - Jangan pilih file “final” hanya dari nama; telusuri commit/branch dan isi.
 
 ## 4. Yuk, Belajar Salat! Activity Book
-[Source repo](https://github.com/khusnajulidar/pnata-belajar-salat) → [Destination](https://github.com/khusnajulidar/pnata-activity-book/tree/main/02-activity-book-salat)
+[Source repo](https://github.com/pnata-edu/pnata-belajar-salat) → [Destination](https://github.com/pnata-edu/pnata-activity-book/tree/main/02-activity-book-salat)
 
 - Worksheet/activity book 10 halaman; kelas 1–2 SD; produk digital direncanakan dijual melalui Lynk.
 - H1 sampul dan H2 lima waktu salat disetujui. H3 persiapan salat pernah dibuat, perlu final review. H4 gerakan salat konsep disetujui, arsip/ilustrasi perlu revisi. H5–10 belum final.
@@ -54,4 +54,4 @@ Dokumen: [README](https://github.com/khusnajulidar/pnata-digital-projects/blob/m
 - Prioritas: revisi H4 setelah arsip tersedia, lalu lanjut H5+. Jangan ubah halaman yang disetujui tanpa arahan.
 - Destination hanya untuk Salat; Wudhu dikeluarkan dari scope. Source repo dipertahankan sampai migrasi aset diverifikasi. README destination menyebut dokumentasi teks sudah disalin, empat gambar H1–H4 belum dimigrasikan.
 
-Dokumen: [Source guide](https://github.com/khusnajulidar/pnata-belajar-salat/blob/main/PROJECT_GUIDE.md), [Destination guide](https://github.com/khusnajulidar/pnata-activity-book/blob/main/PROJECT_GUIDE.md), [Destination changelog](https://github.com/khusnajulidar/pnata-activity-book/blob/main/CHANGELOG.md).
+Dokumen: [Source guide](https://github.com/pnata-edu/pnata-belajar-salat/blob/main/PROJECT_GUIDE.md), [Destination guide](https://github.com/pnata-edu/pnata-activity-book/blob/main/PROJECT_GUIDE.md), [Destination changelog](https://github.com/pnata-edu/pnata-activity-book/blob/main/CHANGELOG.md).

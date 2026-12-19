@@ -15,7 +15,7 @@
 
 ### Audio dzikir setelah wudhu (Belajar Wudhu sesuai Sunnah)
 - Branch `wudhu/audio-dzikir-setelah-wudhu` di `pnata-digital-projects` (turunan `main` `c38016f`): halaman pemutar `activity-book-wudhu/audio/dzikir-setelah-wudhu/index.html` (commit `99db4e4`) dan `dzikir-setelah-wudhu.mp3` (211.955 byte, diunggah pengguna; 8,8 detik, 192 kbps). PR belum digabung.
-- Belum: gabungkan branch ke `main`, aktifkan GitHub Pages (Settings, Pages, deploy dari branch `main`, folder root) di `pnata-digital-projects`, lalu uji alamat `https://khusnajulidar.github.io/pnata-digital-projects/activity-book-wudhu/audio/dzikir-setelah-wudhu/` (belum diuji) di HP.
+- Belum: gabungkan branch ke `main`, aktifkan GitHub Pages (Settings, Pages, deploy dari branch `main`, folder root) di `pnata-digital-projects`, lalu uji alamat `https://pnata-edu.github.io/pnata-digital-projects/activity-book-wudhu/audio/dzikir-setelah-wudhu/` (belum diuji) di HP.
 - PDF dengan ikon: dibuat di sesi sebelumnya (file tidak tersimpan di GitHub). Cara membuat ulang dari PDF asli (12 halaman gambar, 791,25 x 1118,25 pt, MediaBox terbalik `[0 1118.25 791.25 0]` yang harus dinormalkan ke `[0 0 W H]` pada halaman 9 sebelum menempel ikon dan tautan): ikon bulat teal `#13A89E` bergaris putih di pojok kanan atas kotak Arab halaman 9; pusat x = 0,9136 x lebar, y dari atas = 0,2382 x tinggi, radius = 0,03636 x lebar; area tautan 1,3 x radius; tautan URI ke alamat di atas. Penempatan ikon disetujui pengguna.
 - Catatan: putar otomatis dapat diblokir peramban HP; anak mungkin perlu mengetuk tombol besar. Tautan di PDF membuka peramban (meninggalkan aplikasi PDF sebentar). Bacaan audio perlu diperiksa pengguna/pemeriksa berilmu; rujukan "HR. Muslim no. 234b" di halaman 9 berstatus NEEDS VERIFICATION.
 

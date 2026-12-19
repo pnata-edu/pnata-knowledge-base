@@ -33,4 +33,4 @@ Aturan makhluk hidup berbeda menurut proyek; selalu baca panduan khusus produk.
 ## Bahasa dan komunikasi
 Sederhana, hangat, informatif, rendah hati; hindari klaim berlebihan, janji hasil, dan tekanan jual. P'Nata bukan personal brand pembuat; tidak perlu menampilkan wajah/keluarga/kehidupan pribadi pembuat. Poster dakwah dan faidah ilmu syar'i termasuk konten akun P'Nata.
 
-[Visual Identity Guide v1.0](https://github.com/khusnajulidar/new-folder/blob/main/Aset-PNata/P-Nata_Visual_Identity_Guide_v1.0.md)
+[Visual Identity Guide v1.0](https://github.com/pnata-edu/new-folder/blob/main/Aset-PNata/P-Nata_Visual_Identity_Guide_v1.0.md)

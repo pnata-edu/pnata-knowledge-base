@@ -2,11 +2,11 @@
 
 ## Repository access
 Add these repositories to one Claude Project:
-1. `khusnajulidar/pnata-knowledge-base` — read this first; it is the curated context layer.
-2. `khusnajulidar/pnata-digital-projects` — detailed game design, source code, mockups, assets and content.
-3. `khusnajulidar/new-folder` — brand guide and assets.
-4. `khusnajulidar/pnata-belajar-salat` — original source/archive until migration is verified.
-5. `khusnajulidar/pnata-activity-book` — current Activity Book Salat destination.
+1. `pnata-edu/pnata-knowledge-base` — read this first; it is the curated context layer.
+2. `pnata-edu/pnata-digital-projects` — detailed game design, source code, mockups, assets and content.
+3. `pnata-edu/new-folder` — brand guide and assets.
+4. `pnata-edu/pnata-belajar-salat` — original source/archive until migration is verified.
+5. `pnata-edu/pnata-activity-book` — current Activity Book Salat destination.
 
 If Claude Project context limits require prioritization, add knowledge base first, then only the relevant project folder(s) from the source repositories. Sync the selected files/branches after important updates.
 

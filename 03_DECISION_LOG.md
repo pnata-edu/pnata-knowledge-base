@@ -50,7 +50,7 @@ Bila bertentangan dengan Mockup 05 v1.7 (tanpa tombol Bantuan; DEL hanya kotak t
 - ACTIVE: mode uji `?buka=semua` dihapus pada versi final.
 
 ## Cinta Rasul — keputusan pengguna 5–8 Des 2026 dan status terbit
-- ACTIVE: Cinta Rasul versi 1 TERBIT di https://khusnajulidar.github.io/cinta-rasul-game/ (repo publik `khusnajulidar/cinta-rasul-game`, GitHub Pages). Mode uji `?buka=semua` sudah dihapus dari versi terbit.
+- ACTIVE: Cinta Rasul versi 1 TERBIT di https://pnata-edu.github.io/cinta-rasul-game/ (repo publik `pnata-edu/cinta-rasul-game`, GitHub Pages). Mode uji `?buka=semua` sudah dihapus dari versi terbit.
 - APPROVED: bintang tetap 9; Wilayah Bonus dan Misi Khusus memberi lencana, bukan bintang. Bonus Kakak 7 pasangan, Adik 5. README disesuaikan.
 - APPROVED: efek suara benar/salah dan suara latar (angin padang pasir; air dan burung di W2, W3, Bonus) menyala bawaan dan dapat dimatikan di jendela Progres. Keyboard fisik berlaku di TTS.
 - APPROVED: HEX dan font Cinta Rasul dikunci. Palet: sand `#F3E4C8`, sandstone `#C98F5A`, oasis `#397A59`, deep palm `#24513F`, sky `#82C5D9`, teal `#347F83`, gold `#E6B957`, ink `#293B37`, ivory `#FFF8EB`. Font: Nunito (Baloo 2 tidak dipakai).

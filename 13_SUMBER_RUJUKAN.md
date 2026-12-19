@@ -43,7 +43,7 @@ Enam situs masyaikh pada tabel berikut disetujui pengguna pada 26 November 2026 
 
 ## Inventaris sumber yang telah digunakan dalam bank soal Petualangan Cinta Rasul
 
-Folder materi yang diperiksa: https://github.com/khusnajulidar/pnata-digital-projects/tree/main/petualangan-cinta-rasul/materi
+Folder materi yang diperiksa: https://github.com/pnata-edu/pnata-digital-projects/tree/main/petualangan-cinta-rasul/materi
 
 Dokumen yang ditemukan mencakup bank TTS, Berburu Kata, Matching Wilayah 1–3, audit gabungan 126 butir, master index/audit register, serta bank bonus Jejak Para Ulama. Inventaris ini adalah catatan asal-usul rujukan yang sudah tercantum di dokumen proyek, bukan pengesahan otomatis terhadap semua sumber.
 

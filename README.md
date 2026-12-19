@@ -24,10 +24,10 @@ Pusat pengetahuan lintas proyek P'Nata: identitas merek, keputusan aktif, riwaya
 - Status di sini adalah rekonstruksi dari GitHub; periksa sumber sebelum mengubah produk.
 
 ## Repository sumber
-- [P'Nata Digital Projects](https://github.com/khusnajulidar/pnata-digital-projects)
-- [P'Nata Visual Assets](https://github.com/khusnajulidar/new-folder)
-- [Yuk, Belajar Salat! — source](https://github.com/khusnajulidar/pnata-belajar-salat)
-- [P'Nata Activity Book — destination](https://github.com/khusnajulidar/pnata-activity-book)
+- [P'Nata Digital Projects](https://github.com/pnata-edu/pnata-digital-projects)
+- [P'Nata Visual Assets](https://github.com/pnata-edu/new-folder)
+- [Yuk, Belajar Salat! — source](https://github.com/pnata-edu/pnata-belajar-salat)
+- [P'Nata Activity Book — destination](https://github.com/pnata-edu/pnata-activity-book)
 
 ## Privasi
 Jangan menyalin ekspor percakapan mentah, data pribadi, kredensial, atau rahasia. Hanya pengetahuan proyek yang telah disaring yang boleh ditambahkan.

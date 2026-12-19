@@ -3,10 +3,10 @@
 ## Repository
 | Repo | Tree entries | Peran |
 |---|---:|---|
-| [pnata-digital-projects](https://github.com/khusnajulidar/pnata-digital-projects) | 320 | Game Adab Makan, Cinta Rasul, Hijaiyah |
-| [new-folder](https://github.com/khusnajulidar/new-folder) | 37 | Aset/identitas |
-| [pnata-belajar-salat](https://github.com/khusnajulidar/pnata-belajar-salat) | 61 | Source/arsip Salat |
-| [pnata-activity-book](https://github.com/khusnajulidar/pnata-activity-book) | 34 | Destination Activity Book Salat |
+| [pnata-digital-projects](https://github.com/pnata-edu/pnata-digital-projects) | 320 | Game Adab Makan, Cinta Rasul, Hijaiyah |
+| [new-folder](https://github.com/pnata-edu/new-folder) | 37 | Aset/identitas |
+| [pnata-belajar-salat](https://github.com/pnata-edu/pnata-belajar-salat) | 61 | Source/arsip Salat |
+| [pnata-activity-book](https://github.com/pnata-edu/pnata-activity-book) | 34 | Destination Activity Book Salat |
 
 Inventaris awal: 486 commits total pada default/main branch (386, 23, 45, 32). Belum audit penuh semua commit dan branch.
 
