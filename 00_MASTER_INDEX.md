@@ -2,6 +2,7 @@
 
 **Versi:** 0.1 — 24 November 2026  
 **Basis:** Empat repositori GitHub yang dapat diakses. Ekspor empat akun ChatGPT belum diterima.
+**Pembaruan 19 Des 2026:** akun GitHub berganti nama dari `khusnajulidar` menjadi `pnata-edu`. Tautan repo di bawah sudah memakai nama baru; alamat lama masih diarahkan GitHub. Alamat GitHub Pages tidak diarahkan otomatis, jadi pakai `https://pnata-edu.github.io/<nama-repo>/`.
 
 ## Ringkasan
 P'Nata adalah merek media belajar anak. Portofolio yang ditemukan mencakup game edukasi digital dan activity book/worksheet. Prioritas lintas proyek: ketepatan materi, pengalaman anak yang mudah digunakan, identitas visual ceria, dan dokumentasi keputusan.
@@ -15,10 +16,10 @@ P'Nata adalah merek media belajar anak. Portofolio yang ditemukan mencakup game 
 ## Repository map
 | Repo | Peran | Tree entries |
 |---|---|---:|
-| [pnata-digital-projects](https://github.com/khusnajulidar/pnata-digital-projects) | Adab Makan, Cinta Rasul, Hijaiyah | 320 |
-| [new-folder](https://github.com/khusnajulidar/new-folder) | Aset/identitas merek | 37 |
-| [pnata-belajar-salat](https://github.com/khusnajulidar/pnata-belajar-salat) | Source/arsip Salat | 61 |
-| [pnata-activity-book](https://github.com/khusnajulidar/pnata-activity-book) | Destination Activity Book Salat | 34 |
+| [pnata-digital-projects](https://github.com/pnata-edu/pnata-digital-projects) | Adab Makan, Cinta Rasul, Hijaiyah | 320 |
+| [new-folder](https://github.com/pnata-edu/new-folder) | Aset/identitas merek | 37 |
+| [pnata-belajar-salat](https://github.com/pnata-edu/pnata-belajar-salat) | Source/arsip Salat | 61 |
+| [pnata-activity-book](https://github.com/pnata-edu/pnata-activity-book) | Destination Activity Book Salat | 34 |
 
 Inventaris awal mencatat 486 commits total pada default/main branch: 386 + 23 + 45 + 32. Angka perlu diperbarui saat audit commit/branch mendalam.
 
