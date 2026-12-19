@@ -16,6 +16,11 @@ Pusat pengetahuan lintas proyek P'Nata: identitas merek, keputusan aktif, riwaya
 8. [Open Questions](07_OPEN_QUESTIONS.md)
 9. [Claude Project Setup](08_CLAUDE_PROJECT_SETUP.md)
 10. [Git History & Branches](09_GIT_HISTORY_AND_BRANCHES.md)
+11. [Session Checkpoint — Cinta Rasul, Taman Ceria, Menara Awan](10_SESSION_CHECKPOINT.md)
+12. [Session Checkpoint — Audit Hijaiyah, Salat, Aset](11_SESSION_CHECKPOINT_AUDIT.md)
+13. [Pola Kerja Dua Akun Claude](12_POLA_KERJA_DUA_AKUN.md)
+14. [Sumber Rujukan dan Register Verifikasi](13_SUMBER_RUJUKAN.md)
+15. [Serah-terima Akun A](14_SERAH_TERIMA_AKUN_A.md)
 
 ## Status
 - ACTIVE / DISETUJUI: keputusan berlaku.

@@ -40,6 +40,8 @@ Konsep approved tidak otomatis berarti aset final atau produk selesai. File ada 
 - [Session Checkpoint — Cinta Rasul](10_SESSION_CHECKPOINT.md)
 - [Session Checkpoint — Audit Hijaiyah, Salat, Aset](11_SESSION_CHECKPOINT_AUDIT.md)
 - [Pola Kerja Dua Akun Claude](12_POLA_KERJA_DUA_AKUN.md)
+- [Sumber Rujukan dan Register Verifikasi](13_SUMBER_RUJUKAN.md)
+- [Serah-terima Akun A](14_SERAH_TERIMA_AKUN_A.md)
 
 ## Batas cakupan
 Belum mencakup empat ekspor ChatGPT, seluruh komentar/percakapan di luar GitHub, pemeriksaan visual seluruh aset, QA browser/perangkat, dan seluruh riwayat non-default branches.
