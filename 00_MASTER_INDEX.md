@@ -42,6 +42,7 @@ Konsep approved tidak otomatis berarti aset final atau produk selesai. File ada 
 - [Pola Kerja Dua Akun Claude](12_POLA_KERJA_DUA_AKUN.md)
 - [Sumber Rujukan dan Register Verifikasi](13_SUMBER_RUJUKAN.md)
 - [Serah-terima Akun A](14_SERAH_TERIMA_AKUN_A.md)
+- [Seri Tauhid (Storybook)](15_SERI_TAUHID.md)
 
 ## Batas cakupan
 Belum mencakup empat ekspor ChatGPT, seluruh komentar/percakapan di luar GitHub, pemeriksaan visual seluruh aset, QA browser/perangkat, dan seluruh riwayat non-default branches.

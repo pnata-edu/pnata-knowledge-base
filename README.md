@@ -21,6 +21,7 @@ Pusat pengetahuan lintas proyek P'Nata: identitas merek, keputusan aktif, riwaya
 13. [Pola Kerja Dua Akun Claude](12_POLA_KERJA_DUA_AKUN.md)
 14. [Sumber Rujukan dan Register Verifikasi](13_SUMBER_RUJUKAN.md)
 15. [Serah-terima Akun A](14_SERAH_TERIMA_AKUN_A.md)
+16. [Seri Tauhid (Storybook)](15_SERI_TAUHID.md)
 
 ## Status
 - ACTIVE / DISETUJUI: keputusan berlaku.
