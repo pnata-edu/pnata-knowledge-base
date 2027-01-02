@@ -1,6 +1,6 @@
 # 10 — Session Checkpoint
 
-**Diperbarui:** 19 Desember 2026 (WIB)
+**Diperbarui:** 2 Januari 2027 (WIB)
 **Fungsi:** titik lanjut untuk sesi Claude berikutnya, termasuk di akun Claude yang berbeda. Perbarui file ini setiap selesai satu tahap kerja; jangan menumpuk banyak versi. Versi 24 Nov 2026 (audit TTS Pilot 02) dan 8 Des 2026 (hanya Cinta Rasul) masih ada di riwayat commit.
 
 ## Cara melanjutkan (untuk Claude di sesi baru)
@@ -28,6 +28,19 @@
 - **Keputusan pengguna (14 Des 2026):** gim orisinal yang hanya mengadopsi pola permainan populer (bukan nama, karakter, atau kode gim lain); tanpa musik; suara laki-laki yang ramah; Taman Ceria tanpa makhluk bernyawa pada gambar; gambar dibuat manual di aplikasi Gemini (bukan lewat API); dua gim dipublikasikan di repo terpisah. Cabang `calon-game-edukasi` di `pnata-digital-projects` berisi versi lama dan boleh dihapus.
 - **Tertunda:** uji di ponsel (tebalkan huruf, suara, kontrol, tegak dan mendatar); materi wudhu, adab, dan ucapan di Balap Perahu ditinjau ustadz; rekam suara sendiri untuk `p-*` dan `soal*` (rekaman nama huruf dan `doa.mp3` sudah masuk 19 Des; doa tetap perlu dipastikan dari sumber shahih); emoji anggota badan di Urutan Wudhu bisa diganti benda; poles tampilan (latar buatan Gemini, animasi); pesan di atas arena sempat menutupi benda di Tangkap Jawaban dan Labirin pada 4 detik pertama.
 
+## Status proyek: Activity Book "Yuk Belajar 20 Adab-Adab di Masjid" (ilustrasi berkualitas 3D) — ditambahkan 2 Jan 2027
+- **Tujuan:** buku aktivitas anak SD (25 halaman A4 portrait) penuh warna dan berilustrasi, mengikuti standar visual buku "Belajar Wudhu sesuai Sunnah" (12 halaman, gambar aslinya dibuat dengan ChatGPT). Buku ini juga menjadi uji skill `ebook-activity-book-islami`.
+- **Standar halaman yang disetujui pengguna:** sampul `cover.jfif` dan halaman Bismillah + Daftar Isi `Daftar_Isi_Adab_di_Masjid-1.png`. Urutan adab mengikuti gambar Daftar Isi: 1 Dzikir Masuk, 2 Masuk dengan Kaki Kanan, 3 Salat Tahiyyatul Masjid, 4 Berpakaian Bersih dan Rapi, 5 Tidak Membawa Bau Makanan Menyengat, 6 Berjalan Tenang Menuju Salat, 7 Menjawab Azan, 8 Mengisi Shaf Terdepan Lebih Dulu, 9 Meluruskan Shaf, 10 Tidak Lewat di Depan Orang Salat, 11–20 seperti draf (suara keras, khutbah Jumat, kebersihan, jual beli, barang hilang, menunggu salat, mencintai masjid, tidak keluar setelah azan, keluar dengan kaki kiri, dzikir keluar).
+- **Standar ilustrasi (dipelajari dari PDF wudhu):** A4 1:1,414 (aslinya 1055 x 1491 px); render 3D kartun lembut ala film animasi; papan judul kayu, kartu krem bergaris kuning, pita judul berwarna, lencana nomor, ikon stiker; isi gambar berupa benda dan anggota tubuh tanpa wajah. Yang TIDAK boleh ditiru dari PDF wudhu: logo "P" di pojok, maskot tetes air berwajah, teks Arab buatan AI, tokoh anak penuh badan.
+- **Hasil sesi ini:**
+  - PDF percobaan 25 halaman berilustrasi vektor buatan kode (Chromium/Playwright): sampul dan Daftar Isi memakai gambar pengguna apa adanya, halaman 3–25 dibuat dengan kode. Disampaikan ke pengguna sebagai BELUM final karena kualitas ilustrasi belum setara render 3D. Berkas ada di sandbox sesi itu dan bisa hilang; tidak perlu dilanjutkan dari sana.
+  - Teks Arab dalil dipindahkan dari PDF draf pengguna sebagai potongan gambar 450 dpi (teks Arab di PDF lama tidak bisa diekstrak benar, dan mengetik dari ingatan dilarang). Hanya dzikir halaman 1 dan 20 yang berupa teks, dicocokkan dengan sunnah.com/muslim:713. Sunnah.com tidak bisa dibuka untuk sebagian hadis lain, jadi sumber dalil tetap dari draf yang sudah disetujui dan perlu ditelaah ulang sebelum cetak.
+  - Tombol audio dzikir (1 dan 20) menunjuk `audio/01-dzikir-masuk-masjid.mp3` dan `audio/20-dzikir-keluar-masjid.mp3`; berkasnya BELUM ada, perlu rekaman tanpa musik.
+  - Paket prompt untuk Gemini/ChatGPT: `Prompt-Buku-Adab-di-Masjid-Standar-Wudhu.md` (satu prompt induk + 21 prompt halaman: 00 dan adab 1–20). Teks Indonesia ditulis persis; panel "Dalil" dikosongkan (Arab, sumber, makna dipasang Claude); labirin (adab 6), teka-teki silang (12), cari kata (16) dikosongkan dan dibuat Claude dengan kode; lafaz ﷺ dan ﷻ diberi celah lalu ditambahkan Claude.
+- **Revisi yang sudah disetujui pengguna (4 Des 2026) dan BELUM diterapkan di PDF percobaan:** judul halaman 3 menjadi "Tahukah Antum?"; "mukallaf" dan "meremehkannya" disederhanakan; kalimat "Mohon ditelaah oleh orang berilmu." dihapus dari kotak Ayo Ceritakan; kotak "Penjelasan ulama" dihapus atau digabung (hanya mengulang); "Syaikh Ibnu Baz" diganti "Syaikh bin Baz"; sapaan "kamu" ke pembaca anak diganti "antum"; sampul tanpa "UNTUK USIA SD" dan tanpa "Draf uji coba"; bilah akhir tiap halaman "Alhamdulillah Aku sudah paham! Warnai bintangnya."; halaman tidak terlalu padat dan tidak terlalu banyak area kosong. Prompt halaman 00 sudah diselaraskan (judul, satu panel Dalil, bilah akhir); sampul dan Daftar Isi pengguna perlu diperiksa apakah teks di dalam gambarnya sudah mengikuti revisi ini.
+- **Menunggu pengguna:** 21 gambar hasil Gemini/ChatGPT (`00.png`–`20.png`, tanpa teks Arab, tanpa wajah/logo) diunggah ke chat Claude.
+- **Langkah berikutnya:** (1) periksa tiap gambar terhadap aturan syariat dan bersihkan sisa logo; (2) pasang teks Arab (dari potongan yang sudah diverifikasi), sumber, makna, puzzle (labirin, TTS, cari kata), dan ikon ﷺ ﷻ dengan kode; (3) terapkan revisi 4 Des di atas; (4) susun PDF A4 berbookmark dan daftar isi tertaut; (5) rekam audio dzikir 1 dan 20; (6) telaah akhir dalil oleh orang berilmu sebelum dicetak atau dijual (rencana jual di lynk.id).
+
 ## Keputusan pengguna terbaru untuk Cinta Rasul (5–8 Des 2026)
 1. Alur GitHub: perubahan pasti dan disetujui langsung ke `main`, tanpa branch per revisi (dicatat di `05`).
 2. Bintang: 9 (satu per permainan utama). Bonus dan Misi Khusus memberi lencana, bukan bintang. Bonus Kakak 7 pasangan, Adik 5.
@@ -53,3 +66,4 @@
 
 ## Langkah berikutnya
 - Menara Awan dan Taman Ceria sudah terbit; lanjutkan dari "Tindakan tertunda" di bagian statusnya (uji ponsel dulu, lalu poles). Cinta Rasul menunggu keputusan di bagian bawah. Pola kerja yang sudah terbukti untuk Cinta Rasul: repo publik tersendiri per game, `index.html` di akar, `aset/` lokal, GitHub Pages; aset dibuat dengan Gemini lalu dikonversi (PNG/WebP) dan diperiksa Claude; uji otomatis Playwright sebelum rilis.
+- Activity Book Adab di Masjid: menunggu 21 gambar dari pengguna, lalu lanjutkan dari "Langkah berikutnya" di bagian statusnya.
